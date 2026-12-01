@@ -1,10 +1,10 @@
 # Beer Goggles
 
-A browser extension that blurs all images and videos on every page, with one on/off switch.
+A browser extension that blurs all images and videos on every page, with one click of its toolbar icon.
 
 ![Beer Goggles icon](icons/icon-128.png)
 
-Some professions require spending time in the armpits of the internet, where you are in danger of unintentionally coming across content that you don't want to see. Beer Goggles provides a guard against this - simply toggle on the beer goggles and all images/video will be blurred.
+Some professions require spending time in the armpits of the internet, where you are in danger of unintentionally coming across content that you don't want to see. Beer Goggles provides a guard against this - simply click the toolbar icon to put on the beer goggles and all images/video will be blurred.
 
 ## What it blurs
 
@@ -54,5 +54,4 @@ There's no build step and there are no dependencies.
 
 - `blur.css` blurs common media tags as soon as the page starts loading, so nothing shows unblurred.
 - `content.js` finds everything else and blurs it with an inline style. It watches the page for changes and rescans every 2 seconds.
-- `popup.html` / `popup.js` is the on/off switch.
-- `background.js` swaps the toolbar icon to match the switch.
+- `background.js` toggles the goggles when you click the toolbar icon, and swaps the icon to match.
